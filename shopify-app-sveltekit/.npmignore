@@ -1,0 +1,30 @@
+# Source files (we publish dist)
+src/
+!src/**/*.d.ts
+
+# Build tools
+.rollup.cache/
+tsconfig.json
+tsconfig.build.json
+rollup.config.js
+jest.config.ts
+.eslintrc.js
+
+# Tests
+**/__tests__/
+**/*.test.ts
+**/*.test.tsx
+**/*.spec.ts
+**/*.spec.tsx
+coverage/
+
+# Development
+.git/
+.gitignore
+.npmignore
+.vscode/
+.idea/
+*.log
+
+# Docs
+docs/

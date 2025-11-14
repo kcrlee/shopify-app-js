@@ -1,0 +1,1 @@
+export const SHOPIFY_SVELTEKIT_LIBRARY_VERSION = '1.0.0';
